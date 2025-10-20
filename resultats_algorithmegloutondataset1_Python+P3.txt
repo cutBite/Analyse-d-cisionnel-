@@ -1,0 +1,40 @@
+RESULTATS - ALGORITHME GLOUTON
+======================================================================
+
+Fichier analyse: dataset1_Python+P3.csv
+Methode: Algorithme Glouton
+Budget maximum: 500,000 F CFA
+
+Actions selectionnees: 25
+Cout total: 499,940.00 F CFA
+Profit total: 198,507.80 F CFA
+Rentabilite: 39.71%
+Temps d'execution: 0.0020 secondes
+
+Liste complete des actions:
+----------------------------------------------------------------------
+Share-CBNY
+Share-CGJM
+Share-EMOV
+Share-EVUW
+Share-FHZN
+Share-FKJW
+Share-GHIZ
+Share-GIAJ
+Share-GTQK
+Share-IFCP
+Share-KMTG
+Share-LGWG
+Share-LPDM
+Share-LRBZ
+Share-MLGM
+Share-MTLR
+Share-NHWA
+Share-QLMK
+Share-QQTU
+Share-SKKC
+Share-UEZB
+Share-USSR
+Share-WPLI
+Share-XJMO
+Share-ZSDE

@@ -1,0 +1,33 @@
+# Analyse décisionnelle - Projet Python
+
+Résumé
+- Petit projet d'optimisation d'investissement (problème du sac à dos 0/1).  
+- Trois scripts principaux :
+  - recherche exhaustive (force brute) : [bruteforce.py](bruteforce.py)  
+  - solution optimisée (programmation dynamique + glouton) : [optimized.py](optimized.py)  
+  - script de comparaison des méthodes et génération de rapport : [compare.py](compare.py)
+
+Structure du projet
+- [bruteforce.py](bruteforce.py) — implémente : [`bruteforce.lire_actions`](bruteforce.py), [`bruteforce.force_brute`](bruteforce.py), [`bruteforce.afficher_resultats`](bruteforce.py)
+- [optimized.py](optimized.py) — implémente : [`optimized.lire_actions`](optimized.py), [`optimized.programmation_dynamique`](optimized.py), [`optimized.algorithme_glouton`](optimized.py), [`optimized.afficher_resultats`](optimized.py), [`optimized.sauvegarder_resultats`](optimized.py)
+- [compare.py](compare.py) — implémente : [`compare.lire_actions`](compare.py), [`compare.force_brute`](compare.py), [`compare.programmation_dynamique`](compare.py), [`compare.algorithme_glouton`](compare.py), [`compare.comparer_methodes`](compare.py), [`compare.afficher_tableau_comparatif`](compare.py), [`compare.generer_rapport`](compare.py)
+- Données :
+  - [data_test.csv](data_test.csv) (format avec noms "Action-#" et pourcentage avec `%`)
+  - [dataset1_Python+P3.csv](dataset1_Python+P3.csv) et [dataset2_Python+P3.csv](dataset2_Python+P3.csv) (grand jeux de données)
+- Sorties et rapports :
+  - [resultats.txt](resultats.txt)
+  - [rapport_comparaison.txt](rapport_comparaison.txt)
+  - fichiers `resultats_...` générés par [optimized.py](optimized.py) (ex. `resultats_algorithmegloutondataset1_Python+P3.txt`, `resultats_programmationdynamiquedataset1_Python+P3.txt`)
+
+Comment ça marche (concepts clés)
+- Une action est lue depuis un CSV et contient : nom, prix et pourcentage de profit. Le profit absolu est calculé par la formule $profit = prix \times (profit\_pct / 100)$.
+- Objectif : choisir un sous-ensemble d'actions dont le coût total ≤ budget (ici 500000) et qui maximise le profit total.
+- Méthodes implémentées :
+  - Force brute : teste toutes les combinaisons (exponentielle) — [`compare.force_brute`](compare.py), [`bruteforce.force_brute`](bruteforce.py).
+  - Programmation dynamique 0/1 (optimal, complexité O(n × Budget)) — [`optimized.programmation_dynamique`](optimized.py), [`compare.programmation_dynamique`](compare.py).
+  - Glouton (approximation rapide, trie par ratio profit/prix) — [`optimized.algorithme_glouton`](optimized.py), [`compare.algorithme_glouton`](compare.py).
+
+Exécution (exemples)
+- Exécuter la force brute (petit fichier) :
+  ```bash
+  python bruteforce.py

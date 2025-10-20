@@ -1,0 +1,93 @@
+================================================================================
+RAPPORT DE COMPARAISON DES METHODES D'OPTIMISATION
+================================================================================
+
+Budget maximum: 500,000 F CFA
+Date: 19/10/2025 11:40:01
+
+
+--------------------------------------------------------------------------------
+FICHIER: data_test.csv
+--------------------------------------------------------------------------------
+
+Force Brute:
+  - Actions selectionnees: 10
+  - Cout total: 498,000.00 F CFA
+  - Profit total: 99,080.00 F CFA
+  - Rentabilite: 19.90%
+  - Temps d'execution: 5.356851 secondes
+
+Programmation Dynamique:
+  - Actions selectionnees: 1
+  - Cout total: 114,000.00 F CFA
+  - Profit total: 99,080.00 F CFA
+  - Rentabilite: 86.91%
+  - Temps d'execution: 5.989911 secondes
+
+Algorithme Glouton:
+  - Actions selectionnees: 12
+  - Cout total: 498,000.00 F CFA
+  - Profit total: 97,480.00 F CFA
+  - Rentabilite: 19.57%
+  - Temps d'execution: 0.000042 secondes
+
+
+--------------------------------------------------------------------------------
+FICHIER: dataset1_Python+P3.csv
+--------------------------------------------------------------------------------
+
+Programmation Dynamique:
+  - Actions selectionnees: 3
+  - Cout total: 62,750.00 F CFA
+  - Profit total: 198,546.52 F CFA
+  - Rentabilite: 316.41%
+  - Temps d'execution: 321.426179 secondes
+
+Algorithme Glouton:
+  - Actions selectionnees: 25
+  - Cout total: 499,940.00 F CFA
+  - Profit total: 198,507.80 F CFA
+  - Rentabilite: 39.71%
+  - Temps d'execution: 0.001237 secondes
+
+
+--------------------------------------------------------------------------------
+FICHIER: dataset2_Python+P3.csv
+--------------------------------------------------------------------------------
+
+Programmation Dynamique:
+  - Actions selectionnees: 5
+  - Cout total: 91,810.00 F CFA
+  - Profit total: 197,964.66 F CFA
+  - Rentabilite: 215.62%
+  - Temps d'execution: 215.951221 secondes
+
+Algorithme Glouton:
+  - Actions selectionnees: 22
+  - Cout total: 499,980.00 F CFA
+  - Profit total: 197,768.35 F CFA
+  - Rentabilite: 39.56%
+  - Temps d'execution: 0.001103 secondes
+
+
+================================================================================
+ANALYSE DE COMPLEXITE
+================================================================================
+
+1. Force Brute:
+   Complexite temporelle: O(2^n)
+   Complexite spatiale: O(n)
+   Avantages: Solution optimale garantie
+   Inconvenients: Impossible pour n > 25
+
+2. Programmation Dynamique:
+   Complexite temporelle: O(n x Budget)
+   Complexite spatiale: O(Budget)
+   Avantages: Solution optimale, temps polynomial
+   Inconvenients: Memoire proportionnelle au budget
+
+3. Algorithme Glouton:
+   Complexite temporelle: O(n log n)
+   Complexite spatiale: O(n)
+   Avantages: Tres rapide
+   Inconvenients: Solution approximative (non optimale)

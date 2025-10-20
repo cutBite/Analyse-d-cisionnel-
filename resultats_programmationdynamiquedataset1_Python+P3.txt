@@ -1,0 +1,18 @@
+RESULTATS - PROGRAMMATION DYNAMIQUE
+======================================================================
+
+Fichier analyse: dataset1_Python+P3.csv
+Methode: Programmation Dynamique
+Budget maximum: 500,000 F CFA
+
+Actions selectionnees: 3
+Cout total: 62,750.00 F CFA
+Profit total: 198,546.52 F CFA
+Rentabilite: 316.41%
+Temps d'execution: 282.8163 secondes
+
+Liste complete des actions:
+----------------------------------------------------------------------
+Share-EMOV
+Share-KZBL
+Share-UEZB
